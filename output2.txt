@@ -1,0 +1,6 @@
+Array: [-3  0  7 -8  2]
+Maximum: 7
+Minimum: -8
+Mean: -0.40
+Elements at indices 1, 3, 5, ...: [ 0 -8]
+After adding 5: [ 2  5 12 -3  7]
