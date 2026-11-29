@@ -1,2 +1,7 @@
-2
-0 -4
+6
+Zoya 80 85
+Aman 80 90
+Bhavna 80 75
+Chirag 92 76
+Dev 60 80
+Esha 80 74

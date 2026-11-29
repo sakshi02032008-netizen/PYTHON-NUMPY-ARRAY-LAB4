@@ -1,2 +1,6 @@
-6
-4 8 15 16 23 42
+5
+Aarav 85 90
+Diya 72 80
+Kabir 55 95
+Meera 91 70
+Rohan 60 75
